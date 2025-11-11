@@ -1,34 +1,57 @@
-# Landing Site - Static HTML (Legacy)
+# Yu Jie (预界)
 
-> ⚠️ **Note**: This folder contains static HTML files for legacy deployment. The main landing site is now built with React and can be found in `src/landing/`.
-
-## Contents
-
-This folder contains:
-- **Error Pages**: `403.html`, `404.html`, `500.html` - Custom error pages for server deployment
-- **.htaccess**: Apache configuration file for security, performance, and URL rewriting
-- **HTACCESS_GUIDE.md**: Complete guide for configuring `.htaccess`
-
-## Current Status
-
-The landing site has been migrated to React. To use the React version:
-
-1. **Development**: Run `npm run dev` and navigate to `http://localhost:3000/landing.html`
-2. **Build**: Run `npm run build` - the React landing site will be built to `dist/landing.html`
-
-## Static HTML Files (Removed)
-
-The following files have been removed in favor of React components:
-- ~~`index.html`~~ → Use `src/landing/LandingHome.tsx`
-- ~~`beta.html`~~ → Use `src/landing/LandingApp.tsx` beta route
-- ~~`about.html`~~ → Use `src/pages/About.tsx`
-
-## Deployment
-
-If you need to deploy static HTML files, you can:
-1. Use the React build output (`dist/landing.html`)
-2. Or copy the error pages and `.htaccess` to your deployment directory
+> The Realm Where Anime Meets Alpha.  
+> World’s first anime-focused prediction market, blending fandom, foresight, and finance, built on BNB Smart Chain (BSC) and compatible with other EVM networks.
 
 ---
 
-**Last Updated**: November 2025
+## 🌸 Overview
+
+Yu Jie (预界) is an on-chain prediction market inspired by anime, gaming, and pop culture.  
+It allows users to predict, trade, and earn based on outcomes tied to trending storylines, studio events, and cultural phenomena — powered by BNB Smart Chain’s scalability and low fees.  
+
+The platform bridges anime fandom and crypto speculation, turning predictions into an interactive, gamified experience where culture meets DeFi.
+
+---
+
+## ⚙️ Technology Stack
+
+- Blockchain: BNB Smart Chain + EVM-compatible chains  
+- Smart Contracts: Solidity ^0.8.0  
+- Frontend: React + Next.js + wagmi + ethers.js  
+- Development: Hardhat + OpenZeppelin libraries  
+- Storage & Indexing: The Graph / IPFS (for decentralized data)  
+
+---
+
+## 🌐 Supported Networks
+
+| Network | Chain ID | Status |
+|----------|-----------|--------|
+| BNB Smart Chain Mainnet | 56 | ✅ Live |
+| BNB Smart Chain Testnet | 97 | ✅ Deprecated (used for beta testing) |
+
+---
+
+## 📜 Contract Addresses
+
+| Network | Core Contract | 
+|----------|----------------|----------------|----------------------|
+| BNB Mainnet | 0x21D6BECb4C56B9d58bBEd45195998cd09C0F9F2b
+| BNB Testnet | 0x.... 
+
+> ⚠️ All official contract addresses will be announced via [Yu Jie’s Official Channels](https://yujie.bet/).  
+> Please do not purchase or interact with any token claiming to be $YUJIE unless verified by the team.
+
+---
+
+## ✨ Core Features
+
+- 🧠 On-chain Prediction Markets: Trade outcomes on anime events, releases, and studio trends.  
+- ⚡ Built for BNB Chain: Fast, low-cost transactions optimized for scalability.  
+- 🧩 Gamified UX: Anime-themed interface blending storytelling and trading.  
+- 💎 Decentralized Governance: Future $YUJIE token to empower community voting and creation.  
+- 🔐 Security First: Timelocked contracts, multisig ownership, and OpenZeppelin standards.  
+- 🌉 EVM Compatibility: Expandable to Polygon, Arbitrum, and other EVM chains.  
+
+---
